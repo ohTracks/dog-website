@@ -1,0 +1,41 @@
+body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+      background-color: #000000;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #ca8a00;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      margin: 25px;
+    }
+
+    button:hover {
+      background-color: #8a630e;
+    }
+
+    #galeria {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1px;
+    }
+
+    #galeria img {
+        width: 250px;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        margin: 3px;
+        border-radius: 10px;
+    }
+
+    #galeria img.visivel {
+      opacity: 1;
+    }
