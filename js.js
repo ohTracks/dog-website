@@ -9,7 +9,7 @@ async function mostrarCachorro() {
     // new image element
     const novaImagem = document.createElement("img");
     novaImagem.src = dados.message;
-    novaImagem.alt = "Cachorro aleatório";
+    novaImagem.alt = "Random Dog";
 
     // append to galery
     galeria.appendChild(novaImagem);
@@ -20,8 +20,8 @@ async function mostrarCachorro() {
     }, 50);
     
   } catch (erro) { // catches errors
-    console.error("Erro ao buscar imagem:", erro);
-    alert("Ops! Não consegui buscar um cachorro agora");
+    console.error("Error while fetching image:", erro);
+    alert("Ops! Couldn't generate dog right now.");
   }
 }
 
